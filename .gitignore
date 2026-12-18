@@ -1,0 +1,7 @@
+dist/
+build/
+*.exe
+*.syso
+*.o
+*.obj
+*.log
